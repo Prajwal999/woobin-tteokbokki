@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Noto Sans KR", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Apple SD Gothic Neo",
+    "Malgun Gothic", sans-serif;
+
+  --color-cream: #fff8f0;
+  --color-cream-deep: #f9ead9;
+  --color-ink: #2a1712;
+  --color-ink-soft: #6b4a3d;
+  --color-gochujang: #c8102e;
+  --color-gochujang-dark: #930b22;
+  --color-ember: #f77f00;
+  --color-gold: #ffb703;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-ember);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: var(--color-gochujang);
+    color: #fff;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .kicker {
+    @apply text-xs font-bold uppercase tracking-[0.22em] text-gochujang;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gochujang px-6 py-3 text-sm font-bold text-white shadow-lg transition-colors duration-200 hover:bg-gochujang-dark;
+  }
+
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/40 bg-white/10 px-6 py-3 text-sm font-bold text-white backdrop-blur-sm transition-colors duration-200 hover:bg-white/20;
+  }
+
+  .korean-word {
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+  }
+
+  .korean-word-tooltip {
+    @apply pointer-events-none absolute bottom-full left-1/2 z-50 mb-2 w-max max-w-[16rem] -translate-x-1/2 rounded-xl bg-ink px-3 py-2 text-xs font-medium leading-relaxed text-white opacity-0 shadow-xl transition-opacity duration-150;
+  }
+
+  .korean-word:hover .korean-word-tooltip,
+  .korean-word:focus-visible .korean-word-tooltip {
+    @apply opacity-100;
+  }
+}
+
+html.reveal-init [data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.reveal-init [data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes hero-zoom {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.hero-image {
+  animation: hero-zoom 1600ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  html.reveal-init [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .hero-image {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

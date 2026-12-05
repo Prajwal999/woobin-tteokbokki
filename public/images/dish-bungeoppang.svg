@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Bungeoppang fish-shaped pastry">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8f0"/>
+      <stop offset="1" stop-color="#f4dfc4"/>
+    </linearGradient>
+    <linearGradient id="fish" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7b955"/>
+      <stop offset="1" stop-color="#c86f1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="420" rx="260" ry="58" fill="#2a1712" opacity=".12"/>
+  <ellipse cx="400" cy="350" rx="250" ry="170" fill="#fff" opacity=".7"/>
+  <ellipse cx="400" cy="350" rx="230" ry="150" fill="#f9ead9"/>
+  <g transform="translate(400 340) rotate(-8)">
+    <path d="M-210 0 C-205 -80 -120 -120 -20 -110 C80 -100 165 -65 205 0 C165 65 80 100 -20 110 C-120 120 -205 80 -210 0Z" fill="url(#fish)" stroke="#8b4513" stroke-width="8"/>
+    <path d="M205 0 L275 -62 L252 -2 L275 62 Z" fill="url(#fish)" stroke="#8b4513" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M-40 -104 C10 -160 80 -158 130 -118" fill="none" stroke="#8b4513" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="-132" cy="-32" r="18" fill="#2a1712"/>
+    <circle cx="-138" cy="-39" r="5" fill="#fff"/>
+    <path d="M-185 25 C-140 45 -95 48 -50 42" fill="none" stroke="#8b4513" stroke-width="8" stroke-linecap="round"/>
+    <g fill="none" stroke="#8b4513" stroke-width="5" opacity=".55">
+      <path d="M-90 -70 L-40 70"/><path d="M-30 -90 L20 82"/><path d="M35 -90 L85 70"/><path d="M100 -70 L145 45"/>
+      <path d="M-120 0 L140 0"/>
+    </g>
+  </g>
+  <g fill="#8b4513" opacity=".45">
+    <circle cx="180" cy="170" r="5"/><circle cx="220" cy="145" r="4"/><circle cx="610" cy="210" r="5"/><circle cx="650" cy="250" r="4"/><circle cx="585" cy="450" r="5"/>
+  </g>
+</svg>

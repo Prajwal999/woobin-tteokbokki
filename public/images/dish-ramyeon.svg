@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ramyeon noodle pot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8f0"/>
+      <stop offset="1" stop-color="#f4dfc4"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454545"/>
+      <stop offset="1" stop-color="#1b1b1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="485" rx="285" ry="48" fill="#2a1712" opacity=".14"/>
+  <path d="M185 280 h430 l-48 210 q-8 36 -45 36 h-244 q-37 0 -45 -36Z" fill="url(#pot)"/>
+  <ellipse cx="400" cy="280" rx="220" ry="85" fill="#3a3a3a"/>
+  <ellipse cx="400" cy="278" rx="198" ry="70" fill="#c1121f"/>
+  <g fill="none" stroke="#f4a261" stroke-width="16" stroke-linecap="round">
+    <path d="M270 260 q50 -35 100 0 t100 0 t100 0"/>
+    <path d="M290 295 q45 30 90 0 t90 0 t90 0"/>
+    <path d="M330 330 q45 -28 90 0 t90 0"/>
+  </g>
+  <ellipse cx="330" cy="258" rx="54" ry="40" fill="#fff" stroke="#f2cc8f" stroke-width="8"/>
+  <circle cx="330" cy="258" r="22" fill="#f4a261"/>
+  <g fill="#2a9d8f">
+    <circle cx="480" cy="250" r="10"/><circle cx="510" cy="270" r="9"/><circle cx="455" cy="290" r="8"/>
+  </g>
+  <g fill="#e63946">
+    <path d="M540 300 l18 -12 8 20Z"/><path d="M500 325 l20 -10 4 21Z"/>
+  </g>
+  <ellipse cx="400" cy="278" rx="198" ry="70" fill="none" stroke="#8b1e1e" stroke-width="6"/>
+  <g stroke="#d9d9d9" stroke-width="10" stroke-linecap="round">
+    <path d="M195 235 l-58 -42"/><path d="M605 235 l58 -42"/>
+  </g>
+</svg>

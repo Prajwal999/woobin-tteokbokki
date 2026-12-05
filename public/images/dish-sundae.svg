@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sundae Korean sausage slices">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8f0"/>
+      <stop offset="1" stop-color="#f4dfc4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="430" rx="275" ry="65" fill="#2a1712" opacity=".12"/>
+  <ellipse cx="400" cy="365" rx="260" ry="175" fill="#fff" opacity=".75"/>
+  <ellipse cx="400" cy="365" rx="240" ry="155" fill="#f9ead9"/>
+  <g stroke="#2b120c" stroke-width="8">
+    <g fill="#5b2a1e">
+      <circle cx="305" cy="320" r="52"/><circle cx="415" cy="300" r="52"/><circle cx="525" cy="330" r="52"/>
+      <circle cx="355" cy="410" r="48"/><circle cx="470" cy="405" r="48"/>
+    </g>
+    <g fill="#d9a066">
+      <circle cx="305" cy="320" r="20"/><circle cx="415" cy="300" r="20"/><circle cx="525" cy="330" r="20"/><circle cx="355" cy="410" r="18"/><circle cx="470" cy="405" r="18"/>
+    </g>
+    <g fill="#7f3d2a" stroke="none">
+      <circle cx="295" cy="308" r="5"/><circle cx="318" cy="333" r="5"/><circle cx="407" cy="287" r="5"/><circle cx="425" cy="312" r="5"/><circle cx="515" cy="318" r="5"/><circle cx="538" cy="340" r="5"/><circle cx="345" cy="398" r="5"/><circle cx="365" cy="423" r="5"/><circle cx="460" cy="394" r="5"/><circle cx="480" cy="417" r="5"/>
+    </g>
+  </g>
+  <g fill="#fff" opacity=".8">
+    <circle cx="250" cy="230" r="6"/><circle cx="560" cy="235" r="5"/><circle cx="590" cy="455" r="6"/><circle cx="210" cy="430" r="5"/>
+  </g>
+  <path d="M190 500 q210 55 420 0" fill="none" stroke="#2a9d8f" stroke-width="8" opacity=".35" stroke-linecap="round"/>
+</svg>
