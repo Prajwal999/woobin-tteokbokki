@@ -43,7 +43,7 @@ export const sampleReviews: SampleReview[] = [
       ko: 'KAIST에서 가깝고 가격도 착하고 양도 많아요. 떡볶이, 튀김, 순대를 한 번에 먹을 수 있는 떡뛰순 세트를 처음 메뉴로 추천해요.',
     },
     createdAt: '2026-11-09T09:10:00.000Z',
-    photos: [asset('images/twigim-in-hand.jpg')],
+    photos: [asset('images/bungeoppang-in-hand.jpg')],
     sample: true,
   },
   {

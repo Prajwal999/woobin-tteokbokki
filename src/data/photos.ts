@@ -35,14 +35,14 @@ export const photos: Photo[] = [
     },
   },
   {
-    id: 'twigim-in-hand',
-    src: 'twigim-in-hand.jpg',
+    id: 'bungeoppang-in-hand',
+    src: 'bungeoppang-in-hand.jpg',
     width: 800,
     height: 800,
     category: 'food',
     alt: {
-      en: 'A person holding a golden fried twigim snack in a paper bag at Woobin',
-      ko: '우빈에서 종이 봉투와 함께 노릇한 튀김을 들고 있는 모습',
+      en: 'A person holding a golden fish-shaped bungeoppang pastry in a paper bag at Woobin',
+      ko: '우빈에서 종이 봉투와 함께 노릇한 붕어빵을 들고 있는 모습',
     },
   },
   {

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Crispy golden twigim fried snacks">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8f0"/>
+      <stop offset="1" stop-color="#f4dfc4"/>
+    </linearGradient>
+    <linearGradient id="fry" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9c96b"/>
+      <stop offset="1" stop-color="#c47a1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="455" rx="270" ry="58" fill="#2a1712" opacity=".12"/>
+  <ellipse cx="400" cy="380" rx="260" ry="165" fill="#fff" opacity=".7"/>
+  <ellipse cx="400" cy="380" rx="240" ry="148" fill="#f9ead9"/>
+  <g stroke="#8b4513" stroke-width="7" stroke-linejoin="round" fill="url(#fry)">
+    <path d="M300 300 C280 250 310 200 360 195 C410 190 440 225 435 270 C470 260 505 285 505 330 C505 380 465 405 415 400 L330 400 C285 405 265 355 300 300Z"/>
+    <path d="M470 235 C500 205 545 210 560 245 C575 280 555 315 522 322 C548 345 542 392 510 405 L455 405 C440 360 445 300 470 235Z" opacity=".95"/>
+    <path d="M245 355 C230 315 255 285 290 290 C320 294 335 320 330 350 C350 355 360 385 342 405 L262 405 C235 402 228 380 245 355Z" opacity=".9"/>
+  </g>
+  <g fill="none" stroke="#7a3b12" stroke-width="4" opacity=".5" stroke-linecap="round">
+    <path d="M320 235 q22 18 12 45"/><path d="M360 250 q-14 22 4 42"/><path d="M395 300 q24 20 10 48"/>
+    <path d="M485 280 q-16 20 2 40"/><path d="M520 300 q18 24 -4 46"/>
+    <path d="M280 340 q16 16 6 38"/><path d="M312 360 q-12 18 4 34"/>
+  </g>
+  <g fill="#7a3b12" opacity=".55">
+    <circle cx="345" cy="285" r="5"/><circle cx="380" cy="330" r="4"/><circle cx="420" cy="320" r="5"/>
+    <circle cx="500" cy="270" r="5"/><circle cx="535" cy="330" r="4"/><circle cx="300" cy="365" r="4"/>
+  </g>
+  <g fill="#fff" opacity=".8">
+    <circle cx="235" cy="215" r="6"/><circle cx="575" cy="205" r="5"/><circle cx="590" cy="440" r="6"/><circle cx="205" cy="420" r="5"/>
+  </g>
+  <path d="M200 505 q200 50 400 0" fill="none" stroke="#e76f51" stroke-width="8" opacity=".3" stroke-linecap="round"/>
+</svg>

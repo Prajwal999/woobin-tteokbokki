@@ -16,7 +16,7 @@ export const menuItems: MenuItem[] = [
     id: 'bungeoppang',
     name: '붕어빵 (Bungeoppang)',
     price: 2000,
-    photo: 'dish-bungeoppang.svg',
+    photo: 'bungeoppang-in-hand.jpg',
   },
   {
     id: 'tteoktwisun-set',
@@ -28,7 +28,7 @@ export const menuItems: MenuItem[] = [
     id: 'twigim',
     name: '튀김 (Twigim)',
     price: 900,
-    photo: 'twigim-in-hand.jpg',
+    photo: 'dish-twigim.svg',
   },
   {
     id: 'ramyeon',
